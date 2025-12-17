@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Christmas Gift Finder</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .card {
+      background-color: white;
+      max-width: 500px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      color: #b11226;
+    }
+
+    select, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 15px;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: #2e7d32;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #256628;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 25px;
+      text-decoration: none;
+      color: #2e7d32;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>🎄 Christmas Gift Finder 🎁</h1>
+    <p>Not sure what to buy? Let Santa help!</p>
+
+    <label for="person">Who is the gift for?</label>
+    <select id="person">
+      <option value="friend">Friend</option>
+      <option value="family">Family Member</option>
+      <option value="partner">Partner</option>
+      <option value="coworker">Coworker</option>
+    </select>
+
+    <label for="budget">Budget?</label>
+    <select id="budget">
+      <option value="low">Under $25</option>
+      <option value="medium">$25–$50</option>
+      <option value="high">$50+</option>
+    </select>
+
+    <button onclick="generateGift()">Find a Gift 🎅</button>
+
+    <div id="result"></div>
+
+    <a href="index.html">⬅ Back to Stranger Things Page</a>
+  </div>
+
+  <script>
+  function generateGift() {
+    const person = document.getElementById("person").value;
+    const budget = document.getElementById("budget").value;
+    const resultDiv = document.getElementById("result");
+
+    let gift = "";
+
+    if (person === "friend" && budget === "low") {
+      gift = "A cozy candle or festive mug ☕";
+    } else if (person === "friend" && budget === "medium") {
+      gift = "A board game or personalized ornament 🎲";
+    } else if (person === "family" && budget === "high") {
+      gift = "A photo book or meaningful keepsake 📸";
+    } else if (person === "partner") {
+      gift = "Something sentimental — jewelry, a framed photo, or a handwritten letter ❤️";
+    } else if (person === "coworker") {
+      gift = "A nice notebook, desk plant, or gourmet snacks 🌿";
+    } else {
+      gift = "A gift card with a holiday card 🎄";
+    }
+
+    resultDiv.textContent = gift;
+  }
+</script>

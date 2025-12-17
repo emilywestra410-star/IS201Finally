@@ -1,0 +1,30 @@
+body {
+background-color: rgb(240, 170, 170);
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+color: #333;
+}
+
+
+nav {
+background-color: rgb(0, 0, 0);
+padding: 10px;
+}
+
+
+nav a {
+color: white;
+margin-right: 15px;
+text-decoration: none;
+}
+
+.section {
+    background-color: rgb(237, 237, 167);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative; 
+}
+
+h1, h2 {
+color: rgb(0, 0, 0);
+}
